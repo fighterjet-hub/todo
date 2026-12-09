@@ -1,9 +1,9 @@
 // Data
 const storageKey = "todo-app";
 const emptyMessages = {
-  all: "No tasks yet.",
-  active: "No active tasks.",
-  done: "No done tasks."
+  all: "No tasks yet. Add one above.",
+  active: "You’re all caught up!",
+  done: "Tick a task and it’ll show up here."
 };
 
 const form = document.querySelector("#add-task");
