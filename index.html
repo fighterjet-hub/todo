@@ -3,9 +3,32 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hello from fighterjet</title>
+    <title>TO DO for MOM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
   </head>
   <body>
-    <h1>Hello from fighterjet</h1>
+    <main>
+      <h1>TO DO for MOM</h1>
+      <form id="add-task">
+        <label for="task-text">New task</label>
+        <div class="add-row">
+          <input id="task-text" type="text" required>
+          <button class="add-button" type="submit">Add</button>
+        </div>
+      </form>
+
+      <div class="list-controls">
+        <div id="filters" class="filters" role="group" aria-label="Filter tasks">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="active" aria-pressed="false">Active</button>
+          <button type="button" data-filter="done" aria-pressed="false">Done</button>
+        </div>
+        <p id="tasks-left" role="status"></p>
+      </div>
+      <ul id="task-list"></ul>
+      <p id="empty-list" hidden></p>
+      <p id="memory-message" role="status" hidden>Tasks could not be saved in this browser.</p>
+    </main>
   </body>
 </html>
